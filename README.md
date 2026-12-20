@@ -23,3 +23,12 @@ GitHub Actions 每四小时计划刷新一次，也可从 Actions 手动触发�
 
 采集器只请求固定公开 RSS，使用字段白名单，去除 URL 查询参数。无需账号或私有凭据。不会读取店铺数据、个人选品、客户或团队资料。GitHub Actions 只提交 data 下的标准快照。MIT 许可适用于本项目代码。
 
+
+## 短视频选品观察
+
+[各平台近期记录](data/videos/latest.json) 和 [分次观测](data/videos/) 计划每 4 小时更新。覆盖 YouTube 公开频道、TikTok 商品视频样本、ViralSpot 的 Instagram 公开报告和 FxTwitter 的 X 公开帖子样本。各平台覆盖范围不同，样本排行不代表全网排名或实际订单。
+
+- 本目录仅发布公开视频链接、采集时间、可获得的发布时间与互动数字。视频文件、封面、个人导入和业务资料均不入库。
+- X 的 views 为帖子浏览量，其他平台为来源报告的视频观看量。null 表示未提供，不能当作 0。点赞与评论由各来源分别提供。
+- 主文件合并最近可用记录，历史文件仅保留当次取得的样本。请看每行的 capturedAt。sourceAsOf 有值时为上游报告时间，重复读取同一报告不会产生新一轮有效观测。
+- 运行 python3 -B video_observations.py 可在本地生成公开指标快照。运行环境需要 Python 3.10 以上和 curl。
