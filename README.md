@@ -32,3 +32,7 @@ GitHub Actions 每四小时计划刷新一次，也可从 Actions 手动触发�
 - X 的 views 为帖子浏览量，其他平台为来源报告的视频观看量。null 表示未提供，不能当作 0。点赞与评论由各来源分别提供。
 - 主文件合并最近可用记录，历史文件仅保留当次取得的样本。请看每行的 capturedAt。sourceAsOf 有值时为上游报告时间，重复读取同一报告不会产生新一轮有效观测。
 - 运行 python3 -B video_observations.py 可在本地生成公开指标快照。运行环境需要 Python 3.10 以上和 curl。
+
+### 每日商品视频发现
+
+从 [ViralCatcher 日榜](https://viralcatcher.com/trending) 补充当日商品视频。rankDate 是上榜日，sourceAsOf 在只有日期时用 UTC 当天零时标记，viewGain 和 gainHours 为公开榜单给出的近似播放增量和观察时长。仅供识别变化，不代表订单或全站排名。

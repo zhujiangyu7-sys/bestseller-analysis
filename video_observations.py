@@ -18,6 +18,8 @@ def public(row):
     if not (u.scheme=='https' and u.netloc==SITES.get(platform) and not u.fragment):raise ValueError('unexpected video URL')
     if u.query and (platform!='YouTube' or not u.query.startswith('v=') or '&' in u.query):raise ValueError('unexpected parameters')
     out={k:row.get(k) for k in ('platform','url','capturedAt','publishedAt','sourceAsOf','views','likes','comments')}
+    if row.get('rankDate'):
+        out.update({k:row.get(k) for k in ('rankDate','viewGain','gainHours','approximate')})
     out['viewMetric']='post_impressions' if platform=='X' else 'video_views'
     return out
 
@@ -42,5 +44,5 @@ def write(rows):
         ordered=sorted(values.values(),key=lambda r:r['capturedAt'],reverse=True)[:1200]
         path.write_text(json.dumps(dict(summary,rows=ordered),ensure_ascii=False,indent=1)+'\n','utf8')
 if __name__=='__main__':
-    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
-        write([x for part in pool.map(collect_one,['youtube','tiktok','igx']) for x in part])
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        write([x for part in pool.map(collect_one,['youtube','tiktok','igx','discovery']) for x in part])
