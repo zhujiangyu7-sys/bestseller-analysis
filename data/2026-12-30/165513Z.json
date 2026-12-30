@@ -1,0 +1,1449 @@
+{
+  "schema": 1,
+  "fetchedAt": "2026-12-30T16:55:13.632Z",
+  "feeds": [
+    {
+      "site": "DE",
+      "kind": "search",
+      "feed": "https://trends.google.com/trending/rss?geo=DE",
+      "ok": true,
+      "count": 10,
+      "observedAt": "2026-12-30T16:55:13.632Z",
+      "comparedWith": "2026-12-30T06:17:52.455Z"
+    },
+    {
+      "site": "UK",
+      "kind": "search",
+      "feed": "https://trends.google.com/trending/rss?geo=GB",
+      "ok": true,
+      "count": 10,
+      "observedAt": "2026-12-30T16:55:13.632Z",
+      "comparedWith": "2026-12-30T06:17:52.455Z"
+    },
+    {
+      "site": "FR",
+      "kind": "search",
+      "feed": "https://trends.google.com/trending/rss?geo=FR",
+      "ok": true,
+      "count": 10,
+      "observedAt": "2026-12-30T16:55:13.632Z",
+      "comparedWith": "2026-12-30T06:17:52.455Z"
+    },
+    {
+      "site": "IT",
+      "kind": "search",
+      "feed": "https://trends.google.com/trending/rss?geo=IT",
+      "ok": true,
+      "count": 10,
+      "observedAt": "2026-12-30T16:55:13.632Z",
+      "comparedWith": "2026-12-30T06:17:52.455Z"
+    },
+    {
+      "site": "ES",
+      "kind": "search",
+      "feed": "https://trends.google.com/trending/rss?geo=ES",
+      "ok": true,
+      "count": 10,
+      "observedAt": "2026-12-30T16:55:13.632Z",
+      "comparedWith": "2026-12-30T06:17:52.455Z"
+    },
+    {
+      "site": "DE",
+      "kind": "deal",
+      "feed": "https://www.mydealz.de/rss/trending",
+      "ok": true,
+      "count": 30,
+      "observedAt": "2026-12-30T16:55:13.632Z",
+      "comparedWith": "2026-12-30T06:17:52.455Z"
+    },
+    {
+      "site": "UK",
+      "kind": "deal",
+      "feed": "https://www.hotukdeals.com/rss/trending",
+      "ok": true,
+      "count": 30,
+      "observedAt": "2026-12-30T16:55:13.632Z",
+      "comparedWith": "2026-12-30T06:17:52.455Z"
+    },
+    {
+      "site": "FR",
+      "kind": "deal",
+      "feed": "https://www.dealabs.com/rss/trending",
+      "ok": true,
+      "count": 30,
+      "observedAt": "2026-12-30T16:55:13.632Z",
+      "comparedWith": "2026-12-30T06:17:52.455Z"
+    },
+    {
+      "site": "ES",
+      "kind": "deal",
+      "feed": "https://www.chollometro.com/rss/trending",
+      "ok": true,
+      "count": 30,
+      "observedAt": "2026-12-30T16:55:13.632Z",
+      "comparedWith": "2026-12-30T06:17:52.455Z"
+    }
+  ],
+  "rows": [
+    {
+      "market": "DE",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:40:00.000Z",
+      "name": "ab wann darf man feuerwerk zünden",
+      "approxSearches": "5000+",
+      "source": "https://trends.google.com/trending?geo=DE"
+    },
+    {
+      "market": "DE",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:40:00.000Z",
+      "name": "rigaer 94",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=DE"
+    },
+    {
+      "market": "DE",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:40:00.000Z",
+      "name": "arbeitsspeicher",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=DE"
+    },
+    {
+      "market": "DE",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:30:00.000Z",
+      "name": "gary anderson darts",
+      "approxSearches": "2000+",
+      "source": "https://trends.google.com/trending?geo=DE"
+    },
+    {
+      "market": "DE",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:30:00.000Z",
+      "name": "alice schwarzer",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=DE"
+    },
+    {
+      "market": "DE",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:30:00.000Z",
+      "name": "julio enciso",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=DE"
+    },
+    {
+      "market": "DE",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:30:00.000Z",
+      "name": "silbereisen",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=DE"
+    },
+    {
+      "market": "DE",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:30:00.000Z",
+      "name": "elmshorn",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=DE"
+    },
+    {
+      "market": "DE",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:20:00.000Z",
+      "name": "die hofwoche",
+      "approxSearches": "2000+",
+      "source": "https://trends.google.com/trending?geo=DE"
+    },
+    {
+      "market": "DE",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:20:00.000Z",
+      "name": "ndr niedersachsen",
+      "approxSearches": "500+",
+      "source": "https://trends.google.com/trending?geo=DE"
+    },
+    {
+      "market": "UK",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:30:00.000Z",
+      "name": "daryl gurney",
+      "approxSearches": "2000+",
+      "source": "https://trends.google.com/trending?geo=GB"
+    },
+    {
+      "market": "UK",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:20:00.000Z",
+      "name": "antonio nusa",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=GB"
+    },
+    {
+      "market": "UK",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:20:00.000Z",
+      "name": "fireworks",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=GB"
+    },
+    {
+      "market": "UK",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:20:00.000Z",
+      "name": "apple tv mick herron thriller",
+      "approxSearches": "100+",
+      "source": "https://trends.google.com/trending?geo=GB"
+    },
+    {
+      "market": "UK",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:10:00.000Z",
+      "name": "india vs south africa",
+      "approxSearches": "2000+",
+      "source": "https://trends.google.com/trending?geo=GB"
+    },
+    {
+      "market": "UK",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:10:00.000Z",
+      "name": "kia",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=GB"
+    },
+    {
+      "market": "UK",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "name": "mo missanga",
+      "approxSearches": "100+",
+      "source": "https://trends.google.com/trending?geo=GB"
+    },
+    {
+      "market": "UK",
+      "kind": "search",
+      "publishedAt": "2026-12-30T15:50:00.000Z",
+      "name": "gary anderson",
+      "approxSearches": "10000+",
+      "source": "https://trends.google.com/trending?geo=GB"
+    },
+    {
+      "market": "UK",
+      "kind": "search",
+      "publishedAt": "2026-12-30T15:50:00.000Z",
+      "name": "tess daly supports vernon kay",
+      "approxSearches": "500+",
+      "source": "https://trends.google.com/trending?geo=GB"
+    },
+    {
+      "market": "UK",
+      "kind": "search",
+      "publishedAt": "2026-12-30T15:40:00.000Z",
+      "name": "mark labbett intensive care update",
+      "approxSearches": "2000+",
+      "source": "https://trends.google.com/trending?geo=GB"
+    },
+    {
+      "market": "FR",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:40:00.000Z",
+      "name": "elordi",
+      "approxSearches": "1000+",
+      "source": "https://trends.google.com/trending?geo=FR"
+    },
+    {
+      "market": "FR",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:40:00.000Z",
+      "name": "jacob elordi",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=FR"
+    },
+    {
+      "market": "FR",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:40:00.000Z",
+      "name": "hamza abdelkarim",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=FR"
+    },
+    {
+      "market": "FR",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:30:00.000Z",
+      "name": "alice star academy",
+      "approxSearches": "5000+",
+      "source": "https://trends.google.com/trending?geo=FR"
+    },
+    {
+      "market": "FR",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:30:00.000Z",
+      "name": "gary anderson",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=FR"
+    },
+    {
+      "market": "FR",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:30:00.000Z",
+      "name": "cédric carrasso",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=FR"
+    },
+    {
+      "market": "FR",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:20:00.000Z",
+      "name": "air algérie",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=FR"
+    },
+    {
+      "market": "FR",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:20:00.000Z",
+      "name": "killian hayes",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=FR"
+    },
+    {
+      "market": "FR",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:10:00.000Z",
+      "name": "maire de biarritz",
+      "approxSearches": "500+",
+      "source": "https://trends.google.com/trending?geo=FR"
+    },
+    {
+      "market": "FR",
+      "kind": "search",
+      "publishedAt": "2026-12-30T15:40:00.000Z",
+      "name": "ici tout commence",
+      "approxSearches": "2000+",
+      "source": "https://trends.google.com/trending?geo=FR"
+    },
+    {
+      "market": "IT",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:30:00.000Z",
+      "name": "stretto",
+      "approxSearches": "500+",
+      "source": "https://trends.google.com/trending?geo=IT"
+    },
+    {
+      "market": "IT",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:20:00.000Z",
+      "name": "4a games",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=IT"
+    },
+    {
+      "market": "IT",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:10:00.000Z",
+      "name": "india vs south africa",
+      "approxSearches": "500+",
+      "source": "https://trends.google.com/trending?geo=IT"
+    },
+    {
+      "market": "IT",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "name": "filip stanković",
+      "approxSearches": "500+",
+      "source": "https://trends.google.com/trending?geo=IT"
+    },
+    {
+      "market": "IT",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "name": "ascolti tv ieri",
+      "approxSearches": "20000+",
+      "source": "https://trends.google.com/trending?geo=IT"
+    },
+    {
+      "market": "IT",
+      "kind": "search",
+      "publishedAt": "2026-12-30T15:50:00.000Z",
+      "name": "davide bonolis",
+      "approxSearches": "500+",
+      "source": "https://trends.google.com/trending?geo=IT"
+    },
+    {
+      "market": "IT",
+      "kind": "search",
+      "publishedAt": "2026-12-30T15:50:00.000Z",
+      "name": "incendio",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=IT"
+    },
+    {
+      "market": "IT",
+      "kind": "search",
+      "publishedAt": "2026-12-30T15:40:00.000Z",
+      "name": "conti correnti cointestati manovra 2027",
+      "approxSearches": "1000+",
+      "source": "https://trends.google.com/trending?geo=IT"
+    },
+    {
+      "market": "IT",
+      "kind": "search",
+      "publishedAt": "2026-12-30T15:40:00.000Z",
+      "name": "uefa europa league",
+      "approxSearches": "500+",
+      "source": "https://trends.google.com/trending?geo=IT"
+    },
+    {
+      "market": "IT",
+      "kind": "search",
+      "publishedAt": "2026-12-30T15:40:00.000Z",
+      "name": "guerra ucraina russia",
+      "approxSearches": "500+",
+      "source": "https://trends.google.com/trending?geo=IT"
+    },
+    {
+      "market": "ES",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:40:00.000Z",
+      "name": "anadolu efes - barça",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=ES"
+    },
+    {
+      "market": "ES",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:40:00.000Z",
+      "name": "kering",
+      "approxSearches": "100+",
+      "source": "https://trends.google.com/trending?geo=ES"
+    },
+    {
+      "market": "ES",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:30:00.000Z",
+      "name": "breogán - leyma coruña",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=ES"
+    },
+    {
+      "market": "ES",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:30:00.000Z",
+      "name": "star wars",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=ES"
+    },
+    {
+      "market": "ES",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:20:00.000Z",
+      "name": "bono",
+      "approxSearches": "500+",
+      "source": "https://trends.google.com/trending?geo=ES"
+    },
+    {
+      "market": "ES",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:20:00.000Z",
+      "name": "pedro sánchez pérez-castejón",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=ES"
+    },
+    {
+      "market": "ES",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:20:00.000Z",
+      "name": "san silvestre valencia 2026",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=ES"
+    },
+    {
+      "market": "ES",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "name": "guàrdia civil",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=ES"
+    },
+    {
+      "market": "ES",
+      "kind": "search",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "name": "spotify camp nou",
+      "approxSearches": "200+",
+      "source": "https://trends.google.com/trending?geo=ES"
+    },
+    {
+      "market": "ES",
+      "kind": "search",
+      "publishedAt": "2026-12-30T15:50:00.000Z",
+      "name": "vinicius da silva",
+      "approxSearches": "2000+",
+      "source": "https://trends.google.com/trending?geo=ES"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:43:19.000Z",
+      "name": "Turtle Beach Recon 70 Gaming-Headset in Schwarz (3,5 mm",
+      "heat": 113,
+      "source": "https://www.mydealz.de/deals/turtle-beach-recon-70-gaming-headset-in-schwarz-35-mm-klinke-40-mm-treiber-klappmikrofon-fur-ps5-ps4-xbox-pc-handy-prime-2904107"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:38:19.000Z",
+      "name": "LEGO Harry Potter (76460) Schloss Hogwarts: Auswahlzeremonie mit Sprechendem",
+      "heat": 128,
+      "source": "https://www.mydealz.de/deals/lego-harry-potter-76460-schloss-hogwarts-auswahlzeremonie-mit-sprechendem-hut-amazon-prime-mediamarkt-2904087"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:36:52.000Z",
+      "name": "[PlayStation Plus Essential Jan. 27] Ghost of Yōtei Legends",
+      "heat": 233,
+      "source": "https://www.mydealz.de/deals/playstation-plus-essential-jan-2027-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter-2904149"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:35:26.000Z",
+      "name": "Aprilia Tuono 660 Factory (MJ 2025) / Öhlins-Fahrwerk /",
+      "heat": 122,
+      "source": "https://www.mydealz.de/deals/aprilia-tuono-660-factory-mj-2025-ohlins-fahrwerk-quickshifter-kurven-abs-auch-als-a2-moglich-neufahrzeuge-2904077"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:27:36.000Z",
+      "name": "RAZER Ornata V3 TKL Gaming-Tastatur - (Mecha-Membran-Switches, mit Anti-UV-Bes",
+      "heat": 271,
+      "source": "https://www.mydealz.de/deals/razer-ornata-v3-tkl-gaming-tastatur-mecha-membran-switches-mit-anti-uv-beschichtung-beleuchtete-separate-medientasten-2886159"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:10:50.000Z",
+      "name": "[Prime] Jack & Jones Blue Denim Jeans ALLE GRÖẞEN",
+      "heat": 132,
+      "source": "https://www.mydealz.de/deals/prime-jack-jones-blue-denim-jeans-alle-grossen-herren-glenn-original-sq-330-noos-jjiglenn-slim-2904055"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:59:42.000Z",
+      "name": "[HSN] Evobasic Whey 4kg | Sorte Schokolade | Preis",
+      "heat": 402,
+      "source": "https://www.mydealz.de/deals/hsn-evobasic-whey-4kg-sorte-schokolade-preis-pro-kg-1945-euro-4kg-fur-7779eur-inkl-gratisversand-im-blitzangebot-2901671"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:58:34.000Z",
+      "name": "FUJIFILM instax mini Evo Cinema Hybrid-Sofortbildkamera | 3-in-1 Hybrid-Kamera",
+      "heat": 136,
+      "source": "https://www.mydealz.de/deals/fujifilm-instax-mini-evo-cinema-hybrid-sofortbildkamera-3-in-1-hybrid-kamera-fur-sofortbildere-videoaufnahmen-und-smartphon-druck-2904093"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:54:39.000Z",
+      "name": "[PRIME] 2x Metallregal, 40 x 80 x 160 cm,",
+      "heat": 123,
+      "source": "https://www.mydealz.de/deals/prime-2x-metallregal-40-x-80-x-160-cm-520-kg-belastbarkeit-fur-keller-werkstatt-und-abstellraum-schwarz-2875459"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:54:34.000Z",
+      "name": "ROBOROCK RockNeo Q105 mit NRTK (Mähroboter)",
+      "heat": 119,
+      "source": "https://www.mydealz.de/deals/roborock-rockneo-q105-mit-nrtk-mahroboter-2902633"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:54:32.000Z",
+      "name": "Kraftixx by Einhell Akku-Laubbläser KX-ALB 1821 Li Kit 18V",
+      "heat": 114,
+      "source": "https://www.mydealz.de/deals/kraftixx-by-einhell-akku-laubblaser-kx-alb-1821-li-kit-18v-inkl-akku-und-ladegerat-2904009"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:53:47.000Z",
+      "name": "Pikit (DE) von Repos Production – Würfel- und Kartenspiel",
+      "heat": 106,
+      "source": "https://www.mydealz.de/deals/pikit-de-von-repos-production-wurfel-und-kartenspiel-fur-2-4-personen-ab-8-jahren-ca-20-minuten-2903729"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:53:29.000Z",
+      "name": "Gillette Mach 3 Standard Rasierer Herren, Metall, Blau/Grau Rasierer",
+      "heat": 133,
+      "source": "https://www.mydealz.de/deals/gillette-mach-3-standard-rasierer-herren-metall-blaugrau-rasierer-plus-12-rasierklingen-2901661"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:53:28.000Z",
+      "name": "[Flaconi] Jean Paul Gaultier Le Male Elixir Absolu Parfum",
+      "heat": 123,
+      "source": "https://www.mydealz.de/deals/flaconi-jean-paul-gaultier-le-male-elixir-absolu-parfum-intense-125ml-fur-7250-eur-bzw-7267-eur-2903000"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:53:17.000Z",
+      "name": "BERING Arctic Sailing Quarzuhr I Herrenuhren | Saphirglas |",
+      "heat": 108,
+      "source": "https://www.mydealz.de/deals/bering-arctic-sailing-herrenuhren-saphirglas-edelstahl-10-atm-40-mm-verschiedene-farben-ab-8039-eur-amazon-2899826"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:53:12.000Z",
+      "name": "Converse Chuck T. Throwback Hightop Herren Sneaker f. 45€",
+      "heat": 126,
+      "source": "https://www.mydealz.de/deals/converse-chuck-t-throwback-hightop-herren-sneaker-f-45eur-gr4141542425434445-kostenloser-versand-moglich-snipes-12-fach-payback-2903839"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:52:56.000Z",
+      "name": "Syntrox Germany RAC-1350W-Oberwil Multifunktionelles Raclette mit Grill Platte",
+      "heat": 110,
+      "source": "https://www.mydealz.de/deals/syntrox-germany-rac-1350w-oberwil-multifunktionelles-raclette-mit-grill-platte-pancake-platte-und-heisser-stein-fur-12-personen-2904046"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:52:17.000Z",
+      "name": "DMX | … And Then There Was X |",
+      "heat": 112,
+      "source": "https://www.mydealz.de/deals/dmx-and-then-there-was-x-vinyl-lp-2888587"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:51:57.000Z",
+      "name": "Samsung OLED S85H 55\" Modell 2026 (4K, OLED HDR,",
+      "heat": 158,
+      "source": "https://www.mydealz.de/deals/samsung-oled-s85h-55-modell-2026-4k-oled-hdr-120-hz-g-sync-freesync-premium-hdmi-21-dolby-atmos-amazon-2904082"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:37:56.000Z",
+      "name": "[MaxiCoffee] Krups My Coffee + EA201BE0 Kaffeevollautomat (hellgrau, 18,5",
+      "heat": 108,
+      "source": "https://www.mydealz.de/deals/maxicoffee-krups-my-coffee-ea201be0-kaffeevollautomat-hellgrau-185-cm-breit-dampfduse-touchdisplay-2904027"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:36:52.000Z",
+      "name": "Michael Jackson - Bad [Vinyl LP] inkl MP3 Autorip",
+      "heat": 169,
+      "source": "https://www.mydealz.de/deals/michael-jackson-bad-vinyl-lp-inkl-mp3-autorip-prime-2904083"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:34:28.000Z",
+      "name": "(Amazon Kindle, Thalia, Apple) Liebe Jenseits Der Zeit -",
+      "heat": 212,
+      "source": "https://www.mydealz.de/deals/amazon-kinde-thalia-apple-liebe-jenseits-der-zeit-mornas-vermachtnis-1-schottischer-zeitreise-roman-ebook-431890-bew-2904071"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:29:43.000Z",
+      "name": "[Epic Games Store PC] kostenlos Another Crab's Treasure (30.12.2026",
+      "heat": 512,
+      "source": "https://www.mydealz.de/deals/epic-games-store-pc-kostenlos-another-crabs-treasure-30122026-31122026-2904090"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:29:24.000Z",
+      "name": "ASUS PRIME B365M-C/CSM Intel B365 Micro-ATX Mainboard - LGA",
+      "heat": 155,
+      "source": "https://www.mydealz.de/deals/asus-prime-b365m-ccsm-intel-b365-micro-atx-mainboard-lga-1151-89-gen-6x-sata-2x-m2-4x-ddr4-diy-nas-home-server-gebraucht-2904062"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:25:56.000Z",
+      "name": "Twin Peaks - Original Soundtrack - Black Vinyl",
+      "heat": 373,
+      "source": "https://www.mydealz.de/deals/twin-peaks-original-soundtrack-green-vinyl-2846926"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:25:08.000Z",
+      "name": "SUNLU Technisches Filament zum Spitzenpreis (z.B PA6-CF für 4",
+      "heat": 149,
+      "source": "https://www.mydealz.de/deals/sunlu-technisches-filament-zum-spitzenpreis-zb-pa6-cf-fur-4-rollen-fur-5119eur-bzw-1280eurkg-2904043"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:23:40.000Z",
+      "name": "Scream - Das Original von 1996 | 4K Ultra",
+      "heat": 104,
+      "source": "https://www.mydealz.de/deals/scream-das-original-von-1996-4k-ultra-hd-dolby-vision-digital-div-weitere-scream-teile-auch-im-angebot-2903708"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:21:59.000Z",
+      "name": "Dreame Mega Pro 456L-D Kühl-Gefrierkombination (456 L, No Frost,",
+      "heat": 126,
+      "source": "https://www.mydealz.de/deals/dreame-mega-pro-456l-d-kuhl-gefrierkombination-456-l-no-frost-201-cm-hoch-39-db-energieklasse-d-2903914"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:21:16.000Z",
+      "name": "MUWO \"Shootout\" Baseballschläger 1 kg GELB",
+      "heat": 123,
+      "source": "https://www.mydealz.de/deals/muwo-shootout-baseballschlager-1-kg-gelb-2904023"
+    },
+    {
+      "market": "DE",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:21:10.000Z",
+      "name": "LEGO 75446 Star Wars Grogu (Lehrling des Mandalorianers)",
+      "heat": 107,
+      "source": "https://www.mydealz.de/deals/lego-75446-star-wars-grogu-lehrling-des-mandalorianers-2903922"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:52:22.000Z",
+      "name": "JOOP! Jump - Eau de Toilette for Men -",
+      "heat": 101,
+      "source": "https://www.hotukdeals.com/deals/joop-jump-eau-de-toilette-for-men-100ml-ps1467-on-amazon-prime-5077624"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:52:15.000Z",
+      "name": "3 Pack Baseball Caps - Dark Grey, Navy Blue,",
+      "heat": 105,
+      "source": "https://www.hotukdeals.com/deals/3-pack-baseball-caps-5077360"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:44:35.000Z",
+      "name": "TCL S45HK 2.0 ch Soundbar for TV,100 Watts, Home",
+      "heat": 111,
+      "source": "https://www.hotukdeals.com/deals/tcl-s45hk-20-ch-soundbar-for-tv100-watts-home-theater-sound-expansion-dolby-atmos-dts-virtualx-5076826"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:43:18.000Z",
+      "name": "PS Plus Essential Games (January) - Kena: Bridge of",
+      "heat": 199,
+      "source": "https://www.hotukdeals.com/deals/ps-plus-essential-monthly-games-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-w-5077839"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:39:21.000Z",
+      "name": "Star Trek: Voyager - Across the Unknown - PC",
+      "heat": 117,
+      "source": "https://www.hotukdeals.com/deals/star-trek-voyager-across-the-unknown-pc-steam-5077183"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:38:11.000Z",
+      "name": "Ninja 300 ml Sip Perfect Hot Drinks Travel Flask,",
+      "heat": 110,
+      "source": "https://www.hotukdeals.com/deals/ninja-300-ml-sip-perfect-hot-drinks-travel-flask-made-bpa-free-dishwasher-safe-insulated-bottle-navy-dw1203euuknv-5059288"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:36:11.000Z",
+      "name": "iD Mobile SIM Only - 60GB 5G Data -",
+      "heat": 118,
+      "source": "https://www.hotukdeals.com/deals/id-mobile-sim-only-60gb-5g-data-unlimited-min-text-eu-roaming-ps60-cashback-ps8pm12m-ps16-topcashback-ps166pm-effective-cost-5077197"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:24:06.000Z",
+      "name": "Really Useful 77L Christmas Tree Plastic Storage Box -",
+      "heat": 139,
+      "source": "https://www.hotukdeals.com/deals/really-useful-77l-christmas-tree-plastic-storage-box-clear-25-off-5067095"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:18:19.000Z",
+      "name": "Barbour Heritage Liddesdale quilted jacket in black - Sizes",
+      "heat": 126,
+      "source": "https://www.hotukdeals.com/deals/barbour-heritage-liddesdale-quilted-jacket-in-black-sizes-s-to-xl-with-code-5077648"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:11:59.000Z",
+      "name": "Up To 80% off Sale - Includes Clothing &",
+      "heat": 116,
+      "source": "https://www.hotukdeals.com/deals/up-to-80-off-sale-includes-clothing-home-extra-10-discount-on-ps40-spend-using-code-5077534"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:10:37.000Z",
+      "name": "Shark PowerDetect Speed Cordless Vacuum – Ultramarine IA1241UK 5",
+      "heat": 113,
+      "source": "https://www.hotukdeals.com/deals/shark-powerdetect-speed-cordless-vacuum-ultramarine-ia1241uk-5-year-guarantee-5077244"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "name": "Another Crab's Treasure (PC) - Free to Keep",
+      "heat": 405,
+      "source": "https://www.hotukdeals.com/deals/another-crabs-treasure-pc-free-to-keep-epic-5077749"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:57:45.000Z",
+      "name": "Kilner Clip Top Jar 1.5 Litre (1500ml) Airtight Glass",
+      "heat": 150,
+      "source": "https://www.hotukdeals.com/deals/kilner-clip-top-jar-15-litre-1500ml-airtight-glass-storage-jar-for-preserving-fruits-vegetables-coffee-tea-rice-flour-nuts-pasta-5077662"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:56:04.000Z",
+      "name": "CyberPower, AMD Ryzen 5 5500, 16GB RAM, 1TB SSD,",
+      "heat": 117,
+      "source": "https://www.hotukdeals.com/deals/cyberpower-amd-ryzen-5-16gb-ram-1tb-ssd-nvidia-geforce-rtx-5060-gaming-desktop-pc-discount-at-checkout-5077450"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:43:39.000Z",
+      "name": "Epson EcoTank 664 Ink Bottles, 70ml, Cyan or Magenta,",
+      "heat": 166,
+      "source": "https://www.hotukdeals.com/deals/epson-ecotank-664-ink-bottles-70ml-cyan-or-magenta-approx-6500-pages-each-free-cc-5077574"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:35:49.000Z",
+      "name": "Robocop: Rogue City Collection (Both Games, All DLC) -",
+      "heat": 182,
+      "source": "https://www.hotukdeals.com/deals/robocop-rogue-city-collection-both-games-all-dlc-pc-steam-sold-by-keyverse-w-code-5077684"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:34:18.000Z",
+      "name": "Hoseasons Bath Mill Lodge Retreat 14 August 7 Nights,",
+      "heat": 124,
+      "source": "https://www.hotukdeals.com/deals/hoseasons-bath-mill-lodge-retreat-14-august-7-nights-5077474"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:22:30.000Z",
+      "name": "Ryzen 9 9950X3D AMD CPU New Gaming CPU Processor",
+      "heat": 161,
+      "source": "https://www.hotukdeals.com/deals/ryzen-9-9950x3d-amd-cpu-new-gaming-cpu-processor-16-core-32-thread-am5-wcode-possible-ps8-off-wpp-at-camhtoo-ltd-store-uk-stock-5077646"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T14:56:13.000Z",
+      "name": "[PC] Anna's Quest - Free To Keep",
+      "heat": 244,
+      "source": "https://www.hotukdeals.com/deals/pc-annas-quest-free-to-keep-5077700"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T14:52:48.000Z",
+      "name": "Philips OneBlade 360 Face QP2724/23 with 3 Stubble Combs",
+      "heat": 214,
+      "source": "https://www.hotukdeals.com/deals/philips-oneblade-360-face-qp272423-with-3-stubble-combs-5077634"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T14:50:01.000Z",
+      "name": "Tom Ford Costa Azzurra Eau de Parfum Spray 100ml",
+      "heat": 115,
+      "source": "https://www.hotukdeals.com/deals/tom-ford-costa-azzura-edp-100ml-5077179"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T14:45:19.000Z",
+      "name": "ASDA Thin Cut 21 Day Matured Beef Steaks 600g",
+      "heat": 205,
+      "source": "https://www.hotukdeals.com/deals/asda-thin-cut-21-day-matured-beef-steaks-600g-at-ps5-5077571"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T14:44:11.000Z",
+      "name": "4 x Finish Ultimate Diamond All in One Lemon",
+      "heat": 161,
+      "source": "https://www.hotukdeals.com/deals/4-x-finish-ultimate-diamond-all-in-one-lemon-50s-dishwasher-tablets-650g-clubcard-price-5077660"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T14:43:34.000Z",
+      "name": "Ninja Luxe Café Premier Plus Series Espresso Machine -",
+      "heat": 163,
+      "source": "https://www.hotukdeals.com/deals/ninja-luxe-cafe-premier-plus-series-espresso-machine-with-code-5077566"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T14:43:19.000Z",
+      "name": "LEGO Icons Ford Model T 11376 Set for Adults,",
+      "heat": 158,
+      "source": "https://www.hotukdeals.com/deals/lego-icons-ford-model-t-11376-set-for-adults-retro-car-model-kit-fabric-roof-tall-wheels-diy-room-decor-1060-pieces-5077214"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T14:42:28.000Z",
+      "name": "Neo: The World Ends with You (Nintendo Switch Game)",
+      "heat": 105,
+      "source": "https://www.hotukdeals.com/deals/neo-the-world-ends-with-you-nintendo-switch-new-5077185"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T14:41:11.000Z",
+      "name": "LEGO Icons Mayor's Mansion 11383 - Discount at Checkout",
+      "heat": 209,
+      "source": "https://www.hotukdeals.com/deals/lego-icons-mayors-mansion-11383-discount-at-checkout-5077681"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T14:25:26.000Z",
+      "name": "Beavertown Gamma Ray American Pale Ale - 5.4% -",
+      "heat": 243,
+      "source": "https://www.hotukdeals.com/deals/beavertown-gemma-ray-american-pale-ale-54-4x330ml-5077680"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T14:24:13.000Z",
+      "name": "New Balance Rebel v5 Men's Running Shoes (with DFC",
+      "heat": 145,
+      "source": "https://www.hotukdeals.com/deals/new-balance-rebel-v5-5077411"
+    },
+    {
+      "market": "UK",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T14:15:15.000Z",
+      "name": "Lindt Lindor Assorted Truffles 600gms Instore Pinner",
+      "heat": 129,
+      "source": "https://www.hotukdeals.com/deals/lindt-lindor-assorted-truffles-600gms-at-975-instite-tesco-5077187"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:52:22.000Z",
+      "name": "Carte PSN d'une valeur de 60€ (Dématérialisé)",
+      "heat": 104,
+      "source": "https://www.dealabs.com/bons-plans/carte-psn-60-eur-dematerialise-3495560"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:51:22.000Z",
+      "name": "PC 14\" Dell Pro 14 Essential - FHD+ IPS",
+      "heat": 107,
+      "source": "https://www.dealabs.com/bons-plans/pc-portable-14-dell-pro-14-essential-fhd-ips-1610-amd-ryzen-7-250-radeon-780m-16-go-ddr5-ssd-512-go-windows-11-pro-avec-chargeur-3495866"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:46:40.000Z",
+      "name": "[Gratuit] 6 réveillons de quartier offerts le 31 décembre",
+      "heat": 102,
+      "source": "https://www.dealabs.com/bons-plans/local-bordeaux-33-gratuit-6-reveillons-de-quartier-offerts-le-31-decembre-repas-buffet-dj-et-soiree-dansante-bordeaux-33-3495747"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:45:03.000Z",
+      "name": "[PS+ Essential/Extra/Premium] Kena: Bridge of Spirits, Party Animals, Ghost",
+      "heat": 134,
+      "source": "https://www.dealabs.com/bons-plans/ps-essentialextrapremium-kena-etc-offerts-sur-ps5ps4-3495883"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:30:29.000Z",
+      "name": "Blu-Ray 4K + Blu-ray Snatch",
+      "heat": 121,
+      "source": "https://www.dealabs.com/bons-plans/blu-ray-4k-blu-ray-snatch-3495672"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:29:00.000Z",
+      "name": "Sélection de Masques de Ski Oakley et Cairn en",
+      "heat": 115,
+      "source": "https://www.dealabs.com/bons-plans/selection-de-masques-de-ski-oakley-et-cairn-en-promotion-via-code-ex-masque-cairn-blaze-spx-photochromique-3495316"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:20:09.000Z",
+      "name": "Légendes Pokémon Z-A sur Nintendo Switch 2 - Le",
+      "heat": 131,
+      "source": "https://www.dealabs.com/bons-plans/pokemon-legendes-za-switch-2-3495777"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:07:24.000Z",
+      "name": "Assassin’s Creed Black Flag Resynced Édition Standard sur PS5",
+      "heat": 124,
+      "source": "https://www.dealabs.com/bons-plans/assassins-creed-black-flag-resynced-edition-standard-ps5-version-francaise-bonus-de-precommande-3490777"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:59:11.000Z",
+      "name": "Multicuiseur Ninja Combi SFP700EU - Cuit-Vapeur, Four & Airfryer",
+      "heat": 210,
+      "source": "https://www.dealabs.com/bons-plans/multicuiseur-rapide-cuit-vapeur-four-et-air-fryer-ninja-combi-12-en-1-3495622"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:56:08.000Z",
+      "name": "De 25% à 30% de réduction ou 30% à",
+      "heat": 189,
+      "source": "https://www.dealabs.com/bons-plans/25-a-30-de-reduction-ou-30-a-34-de-cagnottage-sur-une-large-selection-de-produits-de-parapharmacie-3495542"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:54:36.000Z",
+      "name": "[Précommande] Forza Horizon 6 PS5 (via reprise d'un jeu",
+      "heat": 157,
+      "source": "https://www.dealabs.com/bons-plans/precommande-forza-horizon-6-ps5-via-reprise-dun-jeu-ou-dun-accessoire-parmi-une-selection-3495712"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:41:41.000Z",
+      "name": "Visseuse sans fil Hychika - 6 Nm, 2000mAh 3.6V",
+      "heat": 138,
+      "source": "https://www.dealabs.com/bons-plans/visseuse-hychika-sans-fil-6-nm-2000mah-36v-avec-20-accessoires-lampe-led-3495035"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:39:39.000Z",
+      "name": "Pyjama bébé 2 pièces matelassé Uniqlo UT The Bears'",
+      "heat": 175,
+      "source": "https://www.dealabs.com/bons-plans/pyjama-bebe-2-pieces-matelasse-uniqlo-ut-the-bears-school-du-12-mois-au-4-ans-3495489"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:37:31.000Z",
+      "name": "Pack de 6 bouteilles de bières La Chouffe -",
+      "heat": 143,
+      "source": "https://www.dealabs.com/bons-plans/pack-de-6-bieres-la-chouffe-6x33cl-3495488"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:35:38.000Z",
+      "name": "Montre Digitale Quartz Casio Vintage F-105W-1AWYEF",
+      "heat": 170,
+      "source": "https://www.dealabs.com/bons-plans/montre-casio-f-105w-1awyef-3495755"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:32:51.000Z",
+      "name": "PC portable 15,3\" Apple MacBook Air 15 avec Puce",
+      "heat": 159,
+      "source": "https://www.dealabs.com/bons-plans/apple-macbook-air-15-pouces-portable-avec-puce-m5-ecran-liquid-retina-153-pouces-memoire-unifiee-16-go-ssd-512-go-ciel-3495615"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:24:20.000Z",
+      "name": "Haribo Banane - 1.05 Kg",
+      "heat": 145,
+      "source": "https://www.dealabs.com/bons-plans/haribo-banane-105-kg-3495300"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:23:11.000Z",
+      "name": "Clair Obscur : Expédition 33 sur PS5",
+      "heat": 194,
+      "source": "https://www.dealabs.com/bons-plans/clair-obscur-expedition-33-sur-ps5-3495725"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:21:46.000Z",
+      "name": "Multiprise/Parafoudre Eaton PS6F Protection Strip 6 FR - 6",
+      "heat": 145,
+      "source": "https://www.dealabs.com/bons-plans/eaton-multipriseparafoudre-eaton-protection-strip-6-fr-6-prises-fr-noir-ps6f-3494793"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:12:55.000Z",
+      "name": "Ys Origin sur Nintendo Switch, PS4 et Xbox One",
+      "heat": 152,
+      "source": "https://www.dealabs.com/bons-plans/ys-origin-sur-nintendo-switch-ps4-et-xbox-one-series-xs-dematerialise-3495522"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:12:23.000Z",
+      "name": "Peluche Mattel Star Wars JKN43 Grogu - 28cm",
+      "heat": 310,
+      "source": "https://www.dealabs.com/bons-plans/peluche-grogu-de-28-cm-3487164"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:11:25.000Z",
+      "name": "Écran PC Gamer 26,5” Acer CE270U X – QD-OLED,",
+      "heat": 210,
+      "source": "https://www.dealabs.com/bons-plans/ecran-pc-gamer-265-acer-ce270u-x-qd-oled-qhd-1440p-240-hz-003-ms-hdmi-21-blanc-3495807"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:09:26.000Z",
+      "name": "Vol A/R Paris (CDG) ⇄ Bali, Indonésie (DPS) via",
+      "heat": 166,
+      "source": "https://www.dealabs.com/bons-plans/vol-ar-paris-cdg-bali-indonesie-dps-via-xiamen-du-17-au-26-mai-2027-bagage-cabine-et-valise-de-23-kg-en-soute-inclus-3495627"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T14:51:50.000Z",
+      "name": "Disque Dur Externe Portable WD My Passport - WD",
+      "heat": 302,
+      "source": "https://www.dealabs.com/bons-plans/wd-6to-my-passport-disque-dur-externe-portable-3495767"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T14:42:17.000Z",
+      "name": "Vol avec escale Aller/Retour Paris (CDG) Tokyo Narita (NRT)",
+      "heat": 250,
+      "source": "https://www.dealabs.com/bons-plans/vol-ar-paris-cdg-tokyo-narita-nrt-japon-du-17-mai-au-16-juin-2027-via-xiamen-bagage-cabine-et-soute-de-23-kg-inclus-3495662"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T14:38:25.000Z",
+      "name": "Anna's Quest Gratuit sur PC (Dématérialisé)",
+      "heat": 389,
+      "source": "https://www.dealabs.com/bons-plans/annas-quest-gratuit-sur-pc-dematerialise-3495808"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T14:28:51.000Z",
+      "name": "Entrée au musée d'Orsay gratuit tous les 1er dimanches",
+      "heat": 237,
+      "source": "https://www.dealabs.com/bons-plans/entree-gratuite-au-musee-dorsay-le-dimanche-3-janvier-2027-reservation-obligatoire-3495789"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T14:14:07.000Z",
+      "name": "Ecran PC 32\" Samsung Odyssey G5 (S32CG554EU) - QHD",
+      "heat": 396,
+      "source": "https://www.dealabs.com/bons-plans/ecran-pc-32-samsung-odyssey-g5-s32cg554eu-qhd-2560x1440-165hz-dalle-va-incurve-hdr10-1ms-freesync-3495769"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T14:02:17.000Z",
+      "name": "Tact Q: Watch Face gratuit sur Android (Dématérialisé -",
+      "heat": 142,
+      "source": "https://www.dealabs.com/bons-plans/tact-q-watch-face-gratuit-sur-android-dematerialise-play-store-3495480"
+    },
+    {
+      "market": "FR",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T13:56:46.000Z",
+      "name": "Lot de 4 Cadenas Burg Wächter",
+      "heat": 204,
+      "source": "https://www.dealabs.com/bons-plans/burg-wachter-40000000000000-chateau-de-fenetre-burg-waechter-3495375"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:53:00.000Z",
+      "name": "Japón: Osaka, Kioto, Tokio y más",
+      "heat": 165,
+      "source": "https://www.chollometro.com/ofertas/japon-osaka-kioto-tokio-y-mas-2136677"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:52:26.000Z",
+      "name": "Orejas silenciosas para Perros, protección contra la ansiedad",
+      "heat": 196,
+      "source": "https://www.chollometro.com/ofertas/orejas-silenciosas-para-perros-proteccion-contra-la-ansiedad-2136828"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:51:57.000Z",
+      "name": "Cámara deportiva DJI Osmo Action 4 Standard Combo (4K/120",
+      "heat": 201,
+      "source": "https://www.chollometro.com/ofertas/camara-deportiva-dji-osmo-action-4-standard-combo-4k120-fps-sensor-113-sumergible-18-m-2-pantallas-tactiles-y-horizonsteady-2136158"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:51:46.000Z",
+      "name": "Pack 2 figuras Bandai Dragon Ball Limit Breaker 30",
+      "heat": 189,
+      "source": "https://www.chollometro.com/ofertas/pack-2-figuras-bandai-dragon-ball-limit-breaker-30-cm-ss3-vegeta-daima-40905-ss2-goku-sparking-con-luz-y-sonido-38566-2136706"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:49:31.000Z",
+      "name": "Carro de mano plegable MUWO 100 l, máx. 110",
+      "heat": 182,
+      "source": "https://www.chollometro.com/ofertas/carro-de-mano-plegable-muwo-100-l-max-110-kg-azulnegro-o-verde-2136155"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:48:13.000Z",
+      "name": "20 Metros Cable RJ-45 CAT7",
+      "heat": 246,
+      "source": "https://www.chollometro.com/ofertas/20-metros-cable-rj-45-cat7-2136906"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:40:44.000Z",
+      "name": "Masters of The Universe 2026 Película Espada He-Man Poderes",
+      "heat": 200,
+      "source": "https://www.chollometro.com/ofertas/masters-of-the-universe-2026-pelicula-espada-he-man-poderes-de-grayskull-electronica-2136856"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:39:12.000Z",
+      "name": "LEGO Icons Ferrari F2004 y Michael Schumacher",
+      "heat": 189,
+      "source": "https://www.chollometro.com/ofertas/lego-icons-ferrari-f2004-y-michael-schumacher-2136892"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:35:14.000Z",
+      "name": "PureCozy Alfombra Salon 200x300cm Blanco Antideslizante Lavable Lavadora Alfom",
+      "heat": 205,
+      "source": "https://www.chollometro.com/ofertas/purecozy-alfombra-salon-200x300cm-blanco-antideslizante-lavable-lavadora-alfombras-de-habitacion-moderna-3d-pelo-corto-carpet-sala-2136713"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:33:43.000Z",
+      "name": "Vovsoft HTTP Requester 6.7 gratis para Windows | Licencia",
+      "heat": 187,
+      "source": "https://www.chollometro.com/ofertas/vovsoft-http-requester-67-gratis-para-windows-licencia-de-por-vida-sin-actualizaciones-2134889"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:30:30.000Z",
+      "name": "LEGO Creator 3 en 1 Fauna Salvaje: León Majestuoso",
+      "heat": 244,
+      "source": "https://www.chollometro.com/ofertas/lego-creator-3-en-1-fauna-salvaje-leon-majestuoso-31386-2126704"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:21:19.000Z",
+      "name": "XIAOMI TV F 55 2026, 55 Pulgadas (140 cm),",
+      "heat": 302,
+      "source": "https://www.chollometro.com/ofertas/xiaomi-tv-f-55-2026-55-pulgadas-140-cm-4k-uhd-smart-tv-fire-os8-control-por-voz-alexa-2136876"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:10:07.000Z",
+      "name": "Recopilación Productos rebajados Deporte Outlet (+ 60% descuento)",
+      "heat": 276,
+      "source": "https://www.chollometro.com/ofertas/recopilacion-productos-rebajados-deporte-outlet-60-descuento-2136675"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T16:00:03.000Z",
+      "name": "Epic Games regala Another Crab's Treasure (30.12.2026)",
+      "heat": 1763,
+      "source": "https://www.chollometro.com/ofertas/epic-games-regala-another-crabs-treasure-30122026-2136758"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:56:29.000Z",
+      "name": "POCO F9 Ultra 5G 16GB 512GB",
+      "heat": 685,
+      "source": "https://www.chollometro.com/ofertas/poco-f9-ultra-5g-16gb-512gb-2136848"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:51:01.000Z",
+      "name": "adidas Unisex Kids' Zapatilla Grand Court 3.0 tallas: 28'5,",
+      "heat": 236,
+      "source": "https://www.chollometro.com/ofertas/adidas-unisex-kids-zapatilla-grand-court-30-tallas-285-29-305-335-34-2135623"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:49:14.000Z",
+      "name": "POCO F9 Ultra 5G 12 GB 256 GB",
+      "heat": 337,
+      "source": "https://www.chollometro.com/ofertas/poco-f9-ultra-5g-12-gb-256-gb-2136834"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:43:56.000Z",
+      "name": "Silla Mecedora XXL, 159 kg, Cojín y Reposacabezas, Balanceo",
+      "heat": 238,
+      "source": "https://www.chollometro.com/ofertas/silla-mecedora-xxl-159-kg-cojin-y-reposacabezas-balanceo-suave-2098165"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:41:30.000Z",
+      "name": "PLAYMOBIL WWE – Hulk Hogan, figura coleccionable con accesorios",
+      "heat": 252,
+      "source": "https://www.chollometro.com/ofertas/playmobil-wwe-hulk-hogan-figura-coleccionable-con-accesorios-y-base-71958-precio-marcando-la-casilla-del-cupon-2136618"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:33:34.000Z",
+      "name": "Cafetera espresso AEG Serie 8000 con molinillo integrado, 30",
+      "heat": 213,
+      "source": "https://www.chollometro.com/ofertas/cafetera-espresso-aeg-serie-8000-con-molinillo-integrado-30-niveles-de-molienda-y-20-bares-2136627"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:30:04.000Z",
+      "name": "Selección Cazachollos Amazon Segunda Mano 55 (Descuentos del 83%",
+      "heat": 222,
+      "source": "https://www.chollometro.com/ofertas/seleccion-cazachollos-amazon-segunda-mano-55-descuentos-del-83-al-50-como-nuevo-y-muy-bueno-2136616"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:29:07.000Z",
+      "name": "LEGO Star Wars Casco de Jango Fett 75408",
+      "heat": 232,
+      "source": "https://www.chollometro.com/ofertas/lego-star-wars-casco-de-jango-fett-75408-2136696"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:27:31.000Z",
+      "name": "Estuches de Navidad en Primor con hasta un 55%",
+      "heat": 259,
+      "source": "https://www.chollometro.com/ofertas/estuches-de-navidad-en-primor-con-hasta-un-55-de-descuento-boss-cacharel-montblanc-jimmy-choo-y-elizabeth-arden-desde-1994-eur-2113020"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:15:49.000Z",
+      "name": "ASICS GEL CUMULUS 28",
+      "heat": 226,
+      "source": "https://www.chollometro.com/ofertas/asics-gel-cumulus-28-2136102"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:07:14.000Z",
+      "name": "LEGO DC Logotipo de Batman 76330",
+      "heat": 288,
+      "source": "https://www.chollometro.com/ofertas/lego-dc-logotipo-de-batman-76330-2136697"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T15:03:36.000Z",
+      "name": "LEGO Star Wars Grogu con Aerocuna 75403",
+      "heat": 250,
+      "source": "https://www.chollometro.com/ofertas/lego-star-wars-grogu-con-aerocuna-75403-2136686"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T14:58:57.000Z",
+      "name": "Sena SMH10-10 Auricular Bluetooth e Intercomunicador para Moto (Paquete",
+      "heat": 230,
+      "source": "https://www.chollometro.com/ofertas/sena-smh10-10-auricular-bluetooth-e-intercomunicador-para-moto-paquete-unitario-hasta-4-motociclistas-2136471"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T14:56:10.000Z",
+      "name": "Oxford - Cuaderno para estudiantes MyNotes A4+ grandes azulejos",
+      "heat": 219,
+      "source": "https://www.chollometro.com/ofertas/oxford-cuaderno-para-estudiantes-mynotes-a4-grandes-azulejos-seyes-160-paginas-encuadernacion-completa-con-tapa-colores-aleatorios-2136630"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T14:52:13.000Z",
+      "name": "Recopilación Mercado Circular IKEA: Electrodomésticos, Sofás, Descanso, PAX, B",
+      "heat": 416,
+      "source": "https://www.chollometro.com/ofertas/recopilacion-mercado-circular-ikea-electrodomesticos-sofas-descanso-pax-bano-y-mas-descuentos-entre-el-34-y-el-60-10-2136684"
+    },
+    {
+      "market": "ES",
+      "kind": "deal",
+      "publishedAt": "2026-12-30T14:51:39.000Z",
+      "name": "LA CORUÑA, Ferrol. Hotel 3* + desayuno buffet. Excelentes",
+      "heat": 359,
+      "source": "https://www.chollometro.com/ofertas/la-coruna-ferrol-hotel-3-desayuno-buffet-excelentes-valoraciones-admiten-mascotas-enero-febrero-marzo-2136688"
+    }
+  ]
+}
